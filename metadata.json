@@ -1,0 +1,8 @@
+{
+  "name": "Supercharge",
+  "description": "Real-time battery charging recognition, targeting Android 16, 17, 15, and 14, customizable threshold alerts (20%, 50%, 80%, 100%), persistent APK pinning, 120Hz ProMotion engine, laptop charging telemetry, and device location radar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

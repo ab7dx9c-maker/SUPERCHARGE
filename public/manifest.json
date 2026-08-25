@@ -1,0 +1,17 @@
+{
+  "name": "Supercharge - Battery & Charging Hub",
+  "short_name": "Supercharge",
+  "description": "Real-time battery charging recognition and customizable widgets for Android 14, 15, 16, and 17",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
